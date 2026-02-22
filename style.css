@@ -1,0 +1,46 @@
+body{
+    /* background-image: url(https://i.pinimg.com/736x/70/69/41/706941d7eab0f1549d6a0aca49aba0fd.jpg); */
+    background-repeat: no-repeat;
+   background-size: cover;
+   background-color: black;
+   padding: 0px;
+}
+.kaimkhani{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+img{
+    width: 350px;
+}
+h1{
+    color: greenyellow;
+    text-shadow: 3px 3px 2px rgb(255, 0, 0);
+    font-style: oblique;
+    font-weight: bolder;
+}
+hr{
+    width: 900px;
+}
+.Azan{
+    width: 300px;
+    padding: 0;
+}
+h2{
+    color: greenyellow;
+    text-shadow: 3px 3px 2px rgb(255, 0, 0); 
+    font-size: large;
+    font-style: oblique;
+    font-size: 30px
+    
+}
+.container{
+       width:800px;
+    margin:0 auto;
+}
+pre{
+    color: greenyellow;
+    font-size:large;
+    font-style: italic;
+    font-weight: bold;
+}
